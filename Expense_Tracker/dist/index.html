@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <meta name="description" content="A simple, thoughtful way to keep track of your money." />
+    <title>Folio — Personal finance</title>
+    <script type="module" crossorigin src="/assets/index-BQeEzVFy.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-B2pxO-9z.css">
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#" aria-label="Folio home">
+          <span class="brand-mark">f.</span><span class="brand-name">folio<span class="brand-dot">.</span></span>
+        </a>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="navigation" aria-label="Main navigation">
+          <button class="nav-link active" data-view="dashboard"><span class="nav-icon">◫</span>Overview</button>
+          <button class="nav-link" data-view="transactions"><span class="nav-icon">↔</span>Transactions</button>
+          <button class="nav-link" data-view="analytics"><span class="nav-icon">▥</span>Analytics</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <button class="nav-link" data-view="settings"><span class="nav-icon">⚙</span>Settings</button>
+          <div class="sidebar-note">
+            <div class="note-icon">✳</div>
+            <p>Your finances,<br /><strong>in good shape.</strong></p>
+            <span>Small steps add up.</span>
+          </div>
+          <div class="profile">
+            <div class="avatar">H</div>
+            <div class="profile-copy"><strong>Hey, there</strong><span>Personal account</span></div>
+            <span class="profile-more">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb"><span>Personal space</span><span class="crumb-slash">/</span><strong id="breadcrumb-current">Overview</strong></div>
+          <div class="topbar-actions">
+            <label class="global-search"><span>⌕</span><input id="global-search" type="search" placeholder="Search anything..." aria-label="Search transactions" /><kbd>⌘ K</kbd></label>
+            <button class="icon-button notification-button" aria-label="Notifications">♧<i></i></button>
+            <button class="avatar top-avatar" aria-label="Profile">H</button>
+          </div>
+        </header>
+        <div class="page-content" id="page-content"></div>
+      </main>
+      <div id="modal-root"></div>
+      <div id="toast-root" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
